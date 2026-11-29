@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="LINK_DA_VERCEL">
+  <a href="portifolio-victor-theta.vercel.app">
     <img src="https://img.shields.io/badge/ACESSAR%20PORTF%C3%93LIO-4F8CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar portfólio">
   </a>
 </p>
@@ -42,7 +42,7 @@ Conheça alguns dos projetos que desenvolvi e acompanhe minha evolução na áre
   <a href="https://github.com/victorsnts7">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="LINK_DA_VERCEL">
+  <a href="portifolio-victor-theta.vercel.app">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-4F8CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio">
   </a>
 </p>
