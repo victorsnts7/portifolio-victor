@@ -1,85 +1,40 @@
-# Portfólio — Victor Henrique
+# Victor Henrique — Portfólio
 
-Portfólio pessoal estático de Victor Henrique, construído com HTML5, CSS3 e JavaScript moderno, sem frameworks ou dependências.
+**Desenvolvedor em formação | Desenvolvimento Web | Tecnologia**
 
-## Direção visual
+Meu portfólio pessoal reúne minha trajetória na área de tecnologia, minhas habilidades e os projetos que desenvolvo. É um espaço para apresentar minha evolução como desenvolvedor, compartilhar experiências práticas e demonstrar meu interesse em criar soluções digitais funcionais, modernas e bem estruturadas.
 
-O projeto usa Soft Dark Mode: `#14161B` no canvas, `#1D2027` nas superfícies, `#F1F3F5` no texto principal e `#4F8CFF` como destaque. A interface usa tipografia do sistema para carregar rápido e permanecer legível em qualquer dispositivo.
+Tenho interesse em desenvolvimento web e tecnologia, com conhecimentos em HTML, CSS, JavaScript, PHP e MySQL. Busco constantemente aprimorar minhas habilidades por meio de estudos e projetos práticos.
 
-## Estrutura
+## 🌐 Acesse meu portfólio
 
-```text
-.
-├── index.html
-├── favicon.svg
-├── css/
-│   └── style.css
-├── js/
-│   ├── main.js
-│   └── projects.js
-└── assets/
-    └── images/
-        └── og-image.svg
-```
+Conheça meus projetos, habilidades e um pouco mais sobre minha trajetória.
 
-## Executar localmente
+**[🚀 VISITAR MEU PORTFÓLIO](COLE_AQUI_O_LINK_DA_VERCEL)**
 
-Como o site usa módulos JavaScript, abra-o com um servidor local em vez de clicar diretamente em `index.html`.
+## Sobre o projeto
 
-No VS Code, use a extensão **Live Server**, ou execute na pasta do projeto:
+O portfólio foi desenvolvido com foco em uma experiência moderna, intuitiva e responsiva, utilizando:
 
-```powershell
-python -m http.server 8000
-```
+- HTML5
+- CSS3
+- JavaScript
+- SVG
 
-Depois, acesse `http://localhost:8000`.
+A identidade visual segue uma proposta minimalista e contemporânea, com tema escuro, elementos interativos e atenção à acessibilidade.
 
-## Atualizar projetos
+## O que você encontrará
 
-Edite `js/projects.js`. Cada item possui `title`, `type`, `description`, `technologies`, `github`, `demo` e `accent`.
+- **Sobre mim:** minha trajetória, interesses e objetivos profissionais.
+- **Habilidades:** tecnologias e ferramentas com as quais trabalho.
+- **Projetos:** aplicações e soluções desenvolvidas na prática.
+- **Contato:** canais para entrar em contato e conhecer melhor meu trabalho.
 
-- Use `null` em `github` ou `demo` quando o link não existir.
-- Use URLs completas e reais para os links publicados.
-- Os dois cards atuais são placeholders identificados; substitua-os antes de publicar o portfólio.
-- Troque `image` pela captura de tela do projeto e atualize `imageAlt` descrevendo-a. Use imagens WebP ou AVIF quando possível.
+## Contato
 
-## Atualizar imagem de perfil e ícones
+- **GitHub:** [@victorsnts7](https://github.com/victorsnts7)
+- **Portfólio:** [Acesse meu site](COLE_AQUI_O_LINK_DA_VERCEL)
 
-A composição de perfil usa `assets/images/profile-placeholder.svg`. Quando tiver uma fotografia profissional, adicione-a em `assets/images/` e altere o `src` da imagem na seção **Sobre mim** de `index.html`.
+---
 
-A imagem de perfil usa `width: 100%` e `height: auto` para preservar a proporção natural em qualquer tela. O enquadramento de segurança usa `object-position: center 20%`; se uma foto específica pedir outro ajuste, altere apenas esse valor no seletor `.profile-placeholder img`.
-
-Os ícones de tecnologia estão em `assets/icons/`. Eles são SVGs locais e podem ser trocados por versões oficiais sem modificar o layout.
-
-## Atualizar contatos
-
-No mesmo arquivo, preencha `contactLinks` com os dados reais. Exemplos seguros estão comentados no arquivo.
-
-- E-mail: `mailto:voce@dominio.com`
-- Telefone: `tel:+5531999999999`
-- WhatsApp: `https://wa.me/5531999999999`
-
-Links não preenchidos não aparecem — isso evita destinos fictícios ou quebrados.
-
-## Cores e tipografia
-
-Os tokens visuais ficam no começo de `css/style.css`, dentro de `:root`. Altere ali cores, espaçamentos, raios e tipografia para manter a consistência do site.
-
-## Publicação
-
-Este site é estático e pode ser publicado no GitHub Pages, Netlify, Vercel ou qualquer hospedagem de arquivos estáticos. Antes de publicar:
-
-1. Substitua os placeholders de projetos e contatos.
-2. Adicione a URL final no `canonical` do `index.html`.
-3. Atualize `og:image` para uma URL absoluta da imagem social depois da publicação.
-4. Faça testes manuais de teclado, leitor de tela e contraste após qualquer alteração de conteúdo.
-
-## Verificações de acessibilidade recomendadas
-
-O projeto inclui estrutura semântica, foco visível, link para pular ao conteúdo, menu acessível, suporte a movimento reduzido e navegação por teclado. Antes de afirmar conformidade, valide manualmente a navegação por teclado, os textos alternativos de imagens reais que forem adicionadas e a leitura com um leitor de tela.
-
-## Interações visuais
-
-Os CTAs principais têm uma borda SVG animada acionada por hover ou foco de teclado. O cursor Aura é uma implementação original em `js/main.js`: é carregado apenas para dispositivos com mouse fino, não substitui o cursor em campos editáveis e é desativado quando `prefers-reduced-motion` está ativo.
-
-O botão **Voltar ao topo** inclui um anel SVG de progresso, calculado com a altura rolável da página e atualizado por `requestAnimationFrame`. Os projetos continuam usando placeholders identificados porque o repositório não possui capturas reais; para substituí-los, atualize `image` e `imageAlt` em `js/projects.js`.
+Desenvolvido por **Victor Henrique**.
